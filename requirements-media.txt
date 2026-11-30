@@ -1,0 +1,5 @@
+# Python tools used by the video skills in .claude/skills
+# Install: pip install -r requirements-media.txt
+openai-whisper   # speech-to-text CLI: `whisper`
+yt-dlp           # video/audio downloader CLI: `yt-dlp`
+-r .claude/skills/shorts/requirements.txt   # faster-whisper, mediapipe, numpy, opencv-python
