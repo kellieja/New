@@ -1,0 +1,7 @@
+# Python tools used by the video skills in .claude/skills
+# Install: pip install -r requirements-media.txt
+openai-whisper   # speech-to-text CLI: `whisper`
+yt-dlp           # video/audio downloader CLI: `yt-dlp`
+-r .claude/skills/shorts/requirements.txt   # faster-whisper, mediapipe, numpy, opencv-python
+earshot @ git+https://github.com/Leonxlnx/earshot@7a7f7c5   # sound-effect generator CLI: `earshot`
+agent-reach @ https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip   # read-only web/social reader CLI (or: uv tool install <that url>)
