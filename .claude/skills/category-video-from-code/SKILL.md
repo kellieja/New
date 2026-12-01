@@ -1,6 +1,6 @@
 ---
 name: category-video-from-code
-description: "Videos made with code category: Make videos from scratch in code (HyperFrames, Remotion, cinetic, lemo-opuscar): launch films, explainers, promos, product demos, charts, maps, kinetic type, logo reveals, lower thirds. Selecting it turns on the whole 34-skill toolkit for the task."
+description: "Videos made with code category: Make videos from scratch in code (HyperFrames, Remotion, cinetic, lemo-opuscar): launch films, explainers, promos, product demos, charts, maps, kinetic type, logo reveals, lower thirds. Selecting it turns on the whole 38-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (34)
+## Skills in this category (38)
 
 - `hyperframes`: Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, ma...
 - `hyperframes-cli`: HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.
@@ -60,3 +60,7 @@ The task: $ARGUMENTS
 - `generative-illustration`: This skill should be used when the user asks to "make an animated illustration", "animate an illustration", "make a generative motion piece" / "动态平面", "turn ...
 - `kinetic-typography`: This skill should be used when the user asks to "animate a headline", "make a kinetic typography video", "do a split-text reveal", "stagger text by character...
 - `logo-animation`: This skill should be used when the user asks to "animate our logo", "make a logo intro/stinger", "build a brand reveal", "create an app splash animation", "l...
+- `remotion-best-practices`: Router for all Remotion skills
+- `gsap-core`: Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).
+- `gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback.
+- `gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and phy...

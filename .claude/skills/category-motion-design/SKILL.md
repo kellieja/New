@@ -1,6 +1,6 @@
 ---
 name: category-motion-design
-description: "Motion design craft category: The craft and business of motion design: timing and easing, art direction, color, composition, After Effects, Lottie, backgrounds, particles, briefs, pricing, revisions and delivery. Selecting it turns on the whole 16-skill toolkit for the task."
+description: "Motion design craft category: The craft and business of motion design: timing and easing, art direction, color, composition, After Effects, Lottie, backgrounds, particles, briefs, pricing, revisions and delivery. Selecting it turns on the whole 25-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (16)
+## Skills in this category (25)
 
 - `animation-principles`: This skill should be used when the user asks to "make this animation feel natural", "fix motion that feels stiff/floaty/cheap", "my animation looks robotic",...
 - `motion-art-direction`: This skill should be used when the user asks to "direct a motion graphics video", "do creative/art direction for a video", "define a motion language", "set t...
@@ -42,3 +42,12 @@ The task: $ARGUMENTS
 - `shader-glsl`: This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (disso...
 - `kinetic-typography`: This skill should be used when the user asks to "animate a headline", "make a kinetic typography video", "do a split-text reveal", "stagger text by character...
 - `logo-animation`: This skill should be used when the user asks to "animate our logo", "make a logo intro/stinger", "build a brand reveal", "create an app splash animation", "l...
+- `gsap-core`: Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).
+- `gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback.
+- `gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and phy...
+- `gsap-utils`: Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe.
+- `gsap-performance`: Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching.
+- `review-animations`: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy.
+- `improve-animations`: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other ...
+- `animation-vocabulary`: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop...
+- `choreograph`: Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one i...

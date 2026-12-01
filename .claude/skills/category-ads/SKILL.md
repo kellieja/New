@@ -1,6 +1,6 @@
 ---
 name: category-ads
-description: "Paid advertising category: Paid ads on Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X: audits, plans, budgets, tracking, creative, landing pages, tests, reports and approved changes. Selecting it turns on the whole 36-skill toolkit for the task."
+description: "Paid advertising category: Paid ads on Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X: audits, plans, budgets, tracking, creative, landing pages, tests, reports and approved changes. Selecting it turns on the whole 45-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (36)
+## Skills in this category (45)
 
 - `ads`: Operate professional paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X.
 - `ads-setup`: Set up a paid-media client, account, data-source, privacy, and mutation-guardrail profile for Claude Ads.
@@ -62,3 +62,12 @@ The task: $ARGUMENTS
 - `ads-x`: Audit X Ads measurement, X Pixel and Conversions API, campaign objectives, keyword and conversation targeting, creative, budgets, brand safety, app measureme...
 - `ad-creative-video`: This skill should be used when the user asks to "make a video ad", "create an animated ad", "build a performance/UGC-style ad", "batch-produce ad creative va...
 - `agent-reach`: Read-only access to platform content: search, read posts, view comments, fetch subtitles, stock quotes and jobs.
+- `cro`: When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or e...
+- `conversion-tracking`: When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubl...
+- `ab-testing`: When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testi...
+- `offers`: When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, ...
+- `marketing-psychology`: When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases,...
+- `gtm-container-audit`: Audits a Google Tag Manager container and scores it against best practices.
+- `gtm-ga4-consent`: Sets up and debugs GA4 and consent mode v2 in Google Tag Manager.
+- `gtm-tracking-plan`: Writes tracking plans and dataLayer specs for Google Tag Manager.
+- `gtm-server-side`: Reviews and configures server-side Google Tag Manager containers.

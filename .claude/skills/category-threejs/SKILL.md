@@ -1,6 +1,6 @@
 ---
 name: category-threejs
-description: "Three.js and WebGL category: 3D on the web with three.js, React Three Fiber and WebGL/WebGPU: scenes, geometry, materials, lighting, shaders, post-processing, particles, animation, assets and performance. Selecting it turns on the whole 16-skill toolkit for the task."
+description: "Three.js and WebGL category: 3D on the web with three.js, React Three Fiber and WebGL/WebGPU: scenes, geometry, materials, lighting, shaders, post-processing, particles, animation, assets and performance. Selecting it turns on the whole 26-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (16)
+## Skills in this category (26)
 
 - `threejs-fundamentals`: Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on W...
 - `threejs-geometry`: Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on We...
@@ -42,3 +42,13 @@ The task: $ARGUMENTS
 - `webgl-threejs-animation`: This skill should be used when the user asks to "build a 3D hero section or WebGL background", "animate a Three.js scene", "play or crossfade GLTF animation ...
 - `shader-glsl`: This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (disso...
 - `particle-system`: This skill should be used when the user asks to "build a particle system", "make confetti/snow/smoke/sparks", "create a connected-dot/constellation network b...
+- `threejs-temporal-stability`: Keep Three.js scenes crisp and artifact-free in motion, not only in converged stills.
+- `threejs-exposure-color-grading`: Build a measured exposure, tone-mapping, and color-grading path in Three.js.
+- `threejs-image-pipeline`: Build a deliberate final-image pipeline for advanced Three.js scenes.
+- `threejs-lighting-and-gi`: Author physically coherent Three.js lighting, HDRI fill, global illumination, and real-time reflections.
+- `threejs-shadow-systems`: Implement stable, scalable directional-shadow systems for Three.js.
+- `threejs-visual-validation`: Validate advanced Three.js graphics as authored systems rather than subjective screenshots.
+- `threejs-reference-reading`: Decode a visual reference into a physically coherent Three.js 3D build plan.
+- `threejs-camera-direction`: Direct advanced Three.js camera systems and solve reference-matched lenses.
+- `threejs-debug-profiler`: Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio l...
+- `site-check`: Verifies a 3D or animated web page in real headless browsers before anyone else sees it.

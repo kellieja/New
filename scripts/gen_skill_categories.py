@@ -12,7 +12,7 @@ CATEGORIES = {
         "Edit real footage: cut, caption, reframe, clip long videos into shorts, talking-head reels, B-roll, delivery specs.",
         "ffmpeg-skill shorts ghost-editor talking-head-b-roll talking-head caption-animation beat-sync-editing "
         "short-form-video audiogram photo-slideshow youtube-intro-outro reverse-any-video video-delivery-specs "
-        "media-use agent-reach",
+        "media-use agent-reach dubbing voice-isolator speech-to-text",
     ),
     "video-from-code": (
         "Videos made with code",
@@ -23,7 +23,7 @@ CATEGORIES = {
         "promo-video testimonial-video text-message-animation countdown-video wrapped-video whiteboard-animation "
         "ad-creative-video lower-thirds tiktok-lower-thirds manim map-animation chart-animation animated-infographic "
         "diagram-animation isometric-animation javascript-animation generative-illustration kinetic-typography "
-        "logo-animation",
+        "logo-animation remotion-best-practices gsap-core gsap-timeline gsap-plugins",
     ),
     "motion-design": (
         "Motion design craft",
@@ -31,14 +31,14 @@ CATEGORIES = {
         "Lottie, backgrounds, particles, briefs, pricing, revisions and delivery.",
         "animation-principles motion-art-direction color-motion shot-composition after-effects brand-motion-guidelines "
         "creative-brief client-revisions motion-pricing video-delivery-specs lottie-animation motion-background "
-        "particle-system shader-glsl kinetic-typography logo-animation",
+        "particle-system shader-glsl kinetic-typography logo-animation gsap-core gsap-timeline gsap-plugins gsap-utils gsap-performance review-animations improve-animations animation-vocabulary choreograph",
     ),
     "web-design": (
         "Web design and animation",
         "Websites and app UI: smooth, accessible animation (GSAP, Framer Motion, CSS, SVG, Lottie), page transitions, "
         "micro-interactions, glass effects, animated backgrounds, and de-slopping AI-looking UI.",
         "unslop 60fps-animation accessible-animation gsap-web micro-interaction page-transition-animation svg-animation "
-        "lottie-animation glassmorphism ascii-animation motion-background diagram-animation",
+        "lottie-animation glassmorphism ascii-animation motion-background diagram-animation web-design-guidelines core-web-vitals performance web-quality-audit review-animations emil-design-eng gestures break-ui improve-animations animation-vocabulary choreograph gsap-react gsap-core gsap-timeline gsap-plugins site-check playwright-cli",
     ),
     "threejs": (
         "Three.js and WebGL",
@@ -46,7 +46,7 @@ CATEGORIES = {
         "shaders, post-processing, particles, animation, assets and performance.",
         "threejs-fundamentals threejs-geometry threejs-materials threejs-lighting threejs-textures threejs-loaders "
         "threejs-animation threejs-interaction threejs-shaders threejs-postprocessing threejs-performance "
-        "threejs-asset-pipeline threejs-react-three-fiber webgl-threejs-animation shader-glsl particle-system",
+        "threejs-asset-pipeline threejs-react-three-fiber webgl-threejs-animation shader-glsl particle-system threejs-temporal-stability threejs-exposure-color-grading threejs-image-pipeline threejs-lighting-and-gi threejs-shadow-systems threejs-visual-validation threejs-reference-reading threejs-camera-direction threejs-debug-profiler site-check",
     ),
     "blender": (
         "Blender production",
@@ -56,7 +56,7 @@ CATEGORIES = {
         "environment-artist vegetation-artist sculpting retopology uv-workflow texture-workflow materials lookdev "
         "lighting rendering compositing camera-cinematography animation rigging cloth-sim physics-sim hair-groom "
         "vfx-fx geometry-nodes procedural-modeling scene-assembly set-dressing archviz asset-optimization "
-        "lod-pipeline collision-proxy export-pipeline unity-export unreal-export godot-export qa-review",
+        "lod-pipeline collision-proxy export-pipeline unity-export unreal-export godot-export qa-review blender-core blender-pipeline-automation blender-addon-development blender-asset-qa blender-texture-baking blender-video-editing blender-facial-shapekeys blender-weather-fx blender-export-pipelines nodebpy scenario-blender-expert scenario-blender-previs-storyboard",
     ),
     "blender-styles": (
         "Blender art styles, moods and genres",
@@ -71,13 +71,13 @@ CATEGORIES = {
         "dark-gritty-mood dream-surreal-mood apocalypse-worlds biome-worlds fantasy-worlds historical-worlds "
         "sci-fi-punk-worlds character-archetypes genre-action-combat genre-card-party-idle "
         "genre-metroidvania-roguelike genre-narrative-vn genre-open-world-sandbox genre-puzzle-platformer "
-        "genre-racing-sports genre-rpg genre-shooter genre-soulslike genre-stealth genre-strategy-sim genre-survival",
+        "genre-racing-sports genre-rpg genre-shooter genre-soulslike genre-stealth genre-strategy-sim genre-survival blender-stylized-npr scenario-blender-grease-pencil scenario-blender-expert",
     ),
     "sound": (
         "Sound and music",
         "Sound for videos, apps and games: generated sound effects (earshot), real licensed recordings and mixing, "
         "code-made soundtracks, music, voiceover, beat sync and audiograms.",
-        "earshot real-sound soundtrack media-use beat-sync-editing audiogram",
+        "earshot real-sound soundtrack media-use beat-sync-editing audiogram music sound-effects voice-changer voice-isolator speech-to-text dubbing music-production",
     ),
     "ads": (
         "Paid advertising",
@@ -87,13 +87,13 @@ CATEGORIES = {
         "ads-competitor ads-research ads-dna ads-create ads-creative ads-generate ads-photoshoot ads-test ads-monitor "
         "ads-optimize ads-launch ads-report ads-validate ads-google ads-meta ads-youtube ads-linkedin ads-tiktok "
         "ads-microsoft ads-apple ads-amazon ads-reddit ads-pinterest ads-snapchat ads-x ad-creative-video "
-        "agent-reach",
+        "agent-reach cro conversion-tracking ab-testing offers marketing-psychology gtm-container-audit gtm-ga4-consent gtm-tracking-plan gtm-server-side",
     ),
     "coding": (
         "Lean coding",
         "Write, review and audit code the lean way: smallest change that works, plain-English reviews, repo audits, "
         "and tracking deliberate shortcuts.",
-        "ponytail ponytail-review ponytail-audit ponytail-debt ponytail-gain ponytail-help",
+        "ponytail ponytail-review ponytail-audit ponytail-debt ponytail-gain ponytail-help systematic-debugging verification-before-completion using-git-worktrees finishing-a-development-branch tdd playwright-cli supply-chain-risk-auditor gha-security-review",
     ),
 }
 

@@ -1,6 +1,6 @@
 ---
 name: category-blender-styles
-description: "Blender art styles, moods and genres category: Art direction for Blender scenes and game assets: visual styles, moods, horror looks, world settings, game genres and character archetypes. Selecting it turns on the whole 56-skill toolkit for the task."
+description: "Blender art styles, moods and genres category: Art direction for Blender scenes and game assets: visual styles, moods, horror looks, world settings, game genres and character archetypes. Selecting it turns on the whole 59-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (56)
+## Skills in this category (59)
 
 - `anime-style`: Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language.
 - `cartoon-style`: Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.
@@ -82,3 +82,6 @@ The task: $ARGUMENTS
 - `genre-stealth`: Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials.
 - `genre-strategy-sim`: Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender.
 - `genre-survival`: Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes.
+- `blender-stylized-npr`: Stylized / NPR looks in Blender 5.3 - toon and cel shading (bands, shadow tint, rim, hard specular), anime faces with custom normals, inverted-hull outlines ...
+- `scenario-blender-grease-pencil`: Use when drawing or animating with Grease Pencil in Blender 5.x from Python: 2D or 2.5D illustration, frame-by-frame animation, a cutout or part-based 2D cha...
+- `scenario-blender-expert`: Use when doing any 3D work in Blender through Python or an MCP bridge, headless or in a live session: modeling, sculpting a character or head, retopology, UV...

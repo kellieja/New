@@ -1,6 +1,6 @@
 ---
 name: category-video-editing
-description: "Video editing category: Edit real footage: cut, caption, reframe, clip long videos into shorts, talking-head reels, B-roll, delivery specs. Selecting it turns on the whole 15-skill toolkit for the task."
+description: "Video editing category: Edit real footage: cut, caption, reframe, clip long videos into shorts, talking-head reels, B-roll, delivery specs. Selecting it turns on the whole 18-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (15)
+## Skills in this category (18)
 
 - `ffmpeg-skill`: Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks.
 - `shorts`: Interactive longform-to-shortform video creator.
@@ -41,3 +41,6 @@ The task: $ARGUMENTS
 - `video-delivery-specs`: This skill should be used when the user asks "what are the specs for Instagram Reels / TikTok / YouTube / broadcast", "export settings for social", "what asp...
 - `media-use`: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colo...
 - `agent-reach`: Read-only access to platform content: search, read posts, view comments, fetch subtitles, stock quotes and jobs.
+- `dubbing`: Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices.
+- `voice-isolator`: Remove background noise and isolate vocals/speech from audio using ElevenLabs Voice Isolator (audio isolation) API.
+- `speech-to-text`: Transcribe audio to text using ElevenLabs Scribe v3.

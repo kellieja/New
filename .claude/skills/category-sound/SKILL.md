@@ -1,6 +1,6 @@
 ---
 name: category-sound
-description: "Sound and music category: Sound for videos, apps and games: generated sound effects (earshot), real licensed recordings and mixing, code-made soundtracks, music, voiceover, beat sync and audiograms. Selecting it turns on the whole 6-skill toolkit for the task."
+description: "Sound and music category: Sound for videos, apps and games: generated sound effects (earshot), real licensed recordings and mixing, code-made soundtracks, music, voiceover, beat sync and audiograms. Selecting it turns on the whole 13-skill toolkit for the task."
 disable-model-invocation: true
 argument-hint: "[what you want to make or do]"
 ---
@@ -24,7 +24,7 @@ The task: $ARGUMENTS
    the general one).
 5. In your first reply, say in one short line which of these skills you are using for this task.
 
-## Skills in this category (6)
+## Skills in this category (13)
 
 - `earshot`: Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hover...
 - `real-sound`: Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthr...
@@ -32,3 +32,10 @@ The task: $ARGUMENTS
 - `media-use`: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colo...
 - `beat-sync-editing`: This skill should be used when the user asks to "cut to the beat", "fix the pacing", "edit this sequence", "sync cuts to music/BPM", "add a match cut / J-cut...
 - `audiogram`: This skill should be used when the user asks to "make an audiogram", "turn a podcast into a video", "create a waveform video", "make a podcast clip video", "...
+- `music`: Generate music using ElevenLabs Music API.
+- `sound-effects`: Generate sound effects from text descriptions using ElevenLabs.
+- `voice-changer`: Transform the voice in an audio recording into a different target voice while preserving emotion, timing, and delivery using the ElevenLabs Voice Changer (sp...
+- `voice-isolator`: Remove background noise and isolate vocals/speech from audio using ElevenLabs Voice Isolator (audio isolation) API.
+- `speech-to-text`: Transcribe audio to text using ElevenLabs Scribe v3.
+- `dubbing`: Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices.
+- `music-production`: Use whenever the user wants original instrumental music, even if they only ask for 'a song' or 'some music': game, film, video or visual novel music, an RPG ...
