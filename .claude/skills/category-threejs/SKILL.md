@@ -52,3 +52,12 @@ The task: $ARGUMENTS
 - `threejs-camera-direction`: Direct advanced Three.js camera systems and solve reference-matched lenses.
 - `threejs-debug-profiler`: Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio l...
 - `site-check`: Verifies a 3D or animated web page in real headless browsers before anyone else sees it.
+
+## Agents in this category (2)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `threejs-specialist`: Builds, fixes and polishes three.js / React Three Fiber / WebGL / WebGPU scenes end to end in its own context - scene setup, geometry, materials, lighting, s...
+- `ui-visual-validator`: Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.

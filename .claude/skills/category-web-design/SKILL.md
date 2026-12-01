@@ -55,3 +55,15 @@ The task: $ARGUMENTS
 - `gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and phy...
 - `site-check`: Verifies a 3D or animated web page in real headless browsers before anyone else sees it.
 - `playwright-cli`: Automate browser interactions, test web pages and work with Playwright tests.
+
+## Agents in this category (5)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `frontend-developer`: Build React components, implement responsive layouts, and handle client-side state management.
+- `accessibility-expert`: Expert accessibility specialist ensuring WCAG compliance, inclusive design, and assistive technology compatibility.
+- `ui-visual-validator`: Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.
+- `motion-engineer`: Implements motion in production frontend code: Framer Motion, GSAP, CSS animations.
+- `frontend-security-coder`: Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns.

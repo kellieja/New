@@ -40,3 +40,19 @@ The task: $ARGUMENTS
 - `playwright-cli`: Automate browser interactions, test web pages and work with Playwright tests.
 - `supply-chain-risk-auditor`: Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived u...
 - `gha-security-review`: GitHub Actions security review for workflow exploitation vulnerabilities.
+
+## Agents in this category (9)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `code-reviewer`: Reviews code for bugs, logic errors, security vulnerabilities, code quality issues, and adherence to project conventions, using confidence-based filtering to...
+- `debugger`: Debugging specialist for errors, test failures, and unexpected behavior.
+- `silent-failure-hunter`: Use this agent when reviewing code changes in a pull request to identify silent failures, inadequate error handling, and inappropriate fallback behavior.
+- `pr-test-analyzer`: Use this agent when you need to review a pull request for test coverage quality and completeness.
+- `comment-analyzer`: Use this agent when you need to analyze code comments for accuracy, completeness, and long-term maintainability.
+- `type-design-analyzer`: Use this agent when you need expert analysis of type design in your codebase.
+- `security-auditor`: Adversarial security reviewer — OWASP Top 10, CWE, dependency CVEs, secrets, injection.
+- `frontend-security-coder`: Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns.
+- `docs-architect`: Creates comprehensive technical documentation from existing codebases.

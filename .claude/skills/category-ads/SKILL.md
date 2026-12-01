@@ -71,3 +71,37 @@ The task: $ARGUMENTS
 - `gtm-ga4-consent`: Sets up and debugs GA4 and consent mode v2 in Google Tag Manager.
 - `gtm-tracking-plan`: Writes tracking plans and dataLayer specs for Google Tag Manager.
 - `gtm-server-side`: Reviews and configures server-side Google Tag Manager containers.
+
+## Agents in this category (27)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `audit-google`: Google Ads evidence and controls specialist.
+- `audit-meta`: Meta Ads evidence and controls specialist.
+- `audit-youtube`: YouTube Ads evidence and controls specialist.
+- `audit-linkedin`: LinkedIn Ads evidence and controls specialist.
+- `audit-tiktok`: TikTok Ads evidence and controls specialist.
+- `audit-microsoft`: Microsoft Advertising evidence and controls specialist.
+- `audit-apple`: Apple Ads evidence and controls specialist.
+- `audit-amazon`: Amazon Ads evidence and controls specialist.
+- `audit-reddit`: Reddit Ads evidence and controls specialist.
+- `audit-pinterest`: Pinterest Ads evidence and controls specialist.
+- `audit-snapchat`: Snapchat Ads evidence and controls specialist.
+- `audit-x`: X Ads evidence and controls specialist.
+- `audit-budget`: Budget and finance specialist.
+- `audit-creative`: Cross-platform creative specialist.
+- `audit-tracking`: Tracking and attribution specialist.
+- `audit-policy-compliance`: Platform policy specialist.
+- `audit-regulatory-compliance`: Regulatory and privacy specialist.
+- `copy-writer`: Bounded paid-media copy worker.
+- `creative-strategist`: Bounded paid-media concept worker.
+- `format-adapter`: Bounded creative-format verification worker.
+- `visual-designer`: Bounded provider-neutral visual candidate worker.
+- `research-worker`: Paid-media research worker for one bounded platform, policy, API, issue, pull-request, or repository slice.
+- `source-verifier`: Adversarial source and claim verifier for paid-media facts, thresholds, policies, APIs, benchmarks, and repository evidence.
+- `skill-reviewer`: Fresh-context reviewer for Claude Ads skill and agent routing, progressive disclosure, prompt contracts, safety boundaries, examples, and runnable verification.
+- `release-verifier`: Fresh-context Claude Ads release verifier.
+- `market-researcher`: Use this agent when you need to analyze markets, understand consumer behavior, assess competitive landscapes, and size opportunities to inform business strat...
+- `competitive-analyst`: Use when you need to analyze direct and indirect competitors, benchmark against market leaders, or develop strategies to strengthen competitive positioning a...

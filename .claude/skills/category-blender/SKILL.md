@@ -76,3 +76,11 @@ The task: $ARGUMENTS
 - `nodebpy`: Build, edit and verify Blender node trees (Geometry Nodes, shader materials and worlds, compositor) as Python code with the nodebpy library.
 - `scenario-blender-expert`: Use when doing any 3D work in Blender through Python or an MCP bridge, headless or in a live session: modeling, sculpting a character or head, retopology, UV...
 - `scenario-blender-previs-storyboard`: Use when turning a script or story into previs, layout, storyboards or an animatic in Blender: beats to shot list, camera and lens per shot, staging, camera ...
+
+## Agents in this category (1)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `blender-specialist`: Does a whole Blender job in its own context - modeling, materials, lighting, rendering, rigging, animation, geometry nodes, art direction in a named style, Q...

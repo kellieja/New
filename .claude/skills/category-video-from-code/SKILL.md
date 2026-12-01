@@ -64,3 +64,12 @@ The task: $ARGUMENTS
 - `gsap-core`: Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion).
 - `gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback.
 - `gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and phy...
+
+## Agents in this category (2)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `audio-quality-controller`: Audio quality enhancement and analysis specialist.
+- `ui-visual-validator`: Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.

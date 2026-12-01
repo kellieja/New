@@ -1,7 +1,7 @@
 """Generate category skills in .claude/skills/category-*/SKILL.md from CATEGORIES below.
 
 Run after adding or removing skills: python3 scripts/gen_skill_categories.py
-It fails if a skill is in no category, so every new skill gets a home.
+It fails if a skill or agent is in no category, so everything new gets a home.
 """
 import os, re, sys, yaml
 
@@ -95,7 +95,44 @@ CATEGORIES = {
         "and tracking deliberate shortcuts.",
         "ponytail ponytail-review ponytail-audit ponytail-debt ponytail-gain ponytail-help systematic-debugging verification-before-completion using-git-worktrees finishing-a-development-branch tdd playwright-cli supply-chain-risk-auditor gha-security-review",
     ),
+    "business": (
+        "Business research and planning",
+        "Size a market, map competitors, pressure-test a product or business idea, shape the offer and read buyer "
+        "psychology, and gather posts, comments and jobs from social sites.",
+        "agent-reach offers marketing-psychology cro ab-testing",
+    ),
 }
+
+# Subagents (.claude/agents/<name>.md) that each category hands whole jobs to.
+AGENTS = {
+    "video-editing": "timestamp-precision-specialist audio-quality-controller",
+    "video-from-code": "audio-quality-controller ui-visual-validator",
+    "motion-design": "motion-engineer ui-visual-validator",
+    "web-design": "frontend-developer accessibility-expert ui-visual-validator motion-engineer frontend-security-coder",
+    "threejs": "threejs-specialist ui-visual-validator",
+    "blender": "blender-specialist",
+    "blender-styles": "blender-specialist",
+    "sound": "audio-quality-controller",
+    "ads": "audit-google audit-meta audit-youtube audit-linkedin audit-tiktok audit-microsoft audit-apple "
+           "audit-amazon audit-reddit audit-pinterest audit-snapchat audit-x audit-budget audit-creative "
+           "audit-tracking audit-policy-compliance audit-regulatory-compliance copy-writer creative-strategist "
+           "format-adapter visual-designer research-worker source-verifier skill-reviewer release-verifier "
+           "market-researcher competitive-analyst",
+    "coding": "code-reviewer debugger silent-failure-hunter pr-test-analyzer comment-analyzer type-design-analyzer "
+              "security-auditor frontend-security-coder docs-architect",
+    "business": "market-researcher competitive-analyst project-idea-validator",
+}
+AGENT_DIR = os.path.join(ROOT, "..", "agents")
+
+
+def agent_desc(name):
+    text = open(os.path.join(AGENT_DIR, name + ".md"), encoding="utf-8").read()
+    m = re.match(r"^---\n(.*?)\n---", text, re.S)
+    dm = re.search(r"^description:\s*(.*?)(?=^\w[\w-]*:|\Z)", m.group(1), re.S | re.M)
+    d = " ".join(dm.group(1).strip().lstrip(">|").strip().strip("'\"").split())
+    d = d.split("\\n")[0].split(" Examples:")[0].split("<example>")[0]
+    first = re.split(r"(?<=[.!?])\s", d, maxsplit=1)[0]
+    return (first[:157] + "...") if len(first) > 160 else first
 
 
 def desc_of(name):
@@ -115,6 +152,7 @@ def main():
     existing = {n for n in os.listdir(ROOT)
                 if os.path.isfile(os.path.join(ROOT, n, "SKILL.md")) and not n.startswith("categor")}
     covered = set()
+    agents_covered = set()
     index_rows = []
     for slug, (title, blurb, names) in CATEGORIES.items():
         names = names.split()
@@ -123,6 +161,22 @@ def main():
         assert len(names) == len(set(names)), slug
         covered.update(names)
         rows = "\n".join(f"- `{n}`: {desc_of(n)}" for n in names)
+        agents = AGENTS.get(slug, "").split()
+        missing_agents = [a for a in agents if not os.path.isfile(os.path.join(AGENT_DIR, a + ".md"))]
+        assert not missing_agents, (slug, missing_agents)
+        agents_covered.update(agents)
+        agent_section = ""
+        if agents:
+            agent_rows = "\n".join(f"- `{a}`: {agent_desc(a)}" for a in agents)
+            agent_section = f"""
+## Agents in this category ({len(agents)})
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+{agent_rows}
+"""
         body = f"""---
 name: category-{slug}
 description: "{title} category: {blurb} Selecting it turns on the whole {len(names)}-skill toolkit for the task."
@@ -152,14 +206,16 @@ The task: $ARGUMENTS
 ## Skills in this category ({len(names)})
 
 {rows}
-"""
+{agent_section}"""
         d = os.path.join(ROOT, f"category-{slug}")
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "SKILL.md"), "w", encoding="utf-8").write(body)
-        index_rows.append(f"| `/category-{slug}` | {title} | {len(names)} | {blurb} |")
+        index_rows.append(f"| `/category-{slug}` | {title} | {len(names)} | {len(agents)} | {blurb} |")
 
     uncovered = sorted(existing - covered)
     assert not uncovered, uncovered
+    all_agents = {f[:-3] for f in os.listdir(AGENT_DIR) if f.endswith(".md") and f != "THIRD_PARTY.md"}
+    assert not all_agents - agents_covered, sorted(all_agents - agents_covered)
 
     index = """---
 name: categories
@@ -168,12 +224,13 @@ description: "Lists the skill categories in this project and what each one turns
 
 # Skill categories
 
-Each category is a slash command that switches on a whole group of skills at once, so there is no need to pick
+Each category is a slash command that switches on a whole group of skills (and the agents that go with them)
+at once, so there is no need to pick
 skills one by one. Type the command, then what you want, for example
 `/category-video-from-code a 20-second launch video for my app`.
 
-| Command | Category | Skills | Covers |
-|---|---|---|---|
+| Command | Category | Skills | Agents | Covers |
+|---|---|---|---|---|
 """ + "\n".join(index_rows) + """
 
 Some skills sit in more than one category (for example `media-use` is in video and sound).

@@ -51,3 +51,12 @@ The task: $ARGUMENTS
 - `improve-animations`: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other ...
 - `animation-vocabulary`: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop...
 - `choreograph`: Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one i...
+
+## Agents in this category (2)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `motion-engineer`: Implements motion in production frontend code: Framer Motion, GSAP, CSS animations.
+- `ui-visual-validator`: Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.

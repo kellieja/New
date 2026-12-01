@@ -44,3 +44,12 @@ The task: $ARGUMENTS
 - `dubbing`: Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices.
 - `voice-isolator`: Remove background noise and isolate vocals/speech from audio using ElevenLabs Voice Isolator (audio isolation) API.
 - `speech-to-text`: Transcribe audio to text using ElevenLabs Scribe v3.
+
+## Agents in this category (2)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `timestamp-precision-specialist`: Frame-accurate timestamp extraction specialist.
+- `audio-quality-controller`: Audio quality enhancement and analysis specialist.

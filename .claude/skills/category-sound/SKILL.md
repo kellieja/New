@@ -39,3 +39,11 @@ The task: $ARGUMENTS
 - `speech-to-text`: Transcribe audio to text using ElevenLabs Scribe v3.
 - `dubbing`: Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices.
 - `music-production`: Use whenever the user wants original instrumental music, even if they only ask for 'a song' or 'some music': game, film, video or visual novel music, an RPG ...
+
+## Agents in this category (1)
+
+Hand a whole self-contained job to one of these with the Agent tool (its own context; it reports back),
+for example a full review, an audit or a finished build. Do the coordinating yourself and check what each
+agent returns before relying on it. Use them only when the job is big enough to be worth a separate run.
+
+- `audio-quality-controller`: Audio quality enhancement and analysis specialist.
