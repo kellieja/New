@@ -113,7 +113,7 @@ def desc_of(name):
 
 def main():
     existing = {n for n in os.listdir(ROOT)
-                if os.path.isfile(os.path.join(ROOT, n, "SKILL.md")) and not n.startswith("category")}
+                if os.path.isfile(os.path.join(ROOT, n, "SKILL.md")) and not n.startswith("categor")}
     covered = set()
     index_rows = []
     for slug, (title, blurb, names) in CATEGORIES.items():
