@@ -1,12 +1,15 @@
 # creator-kit
 
-Eight Claude skills:
+Eleven Claude skills:
 
 - `youtube-studio`: research, voice, edit, animate, caption and export a YouTube video, or match an effect from a reference clip
 - `youtube-to-skill`: find popular creators in a niche, and turn a YouTube video or channel into a new Claude skill, with your approval before it is written
 - `3d-video-sound`: pick and install the right tool for 3D, video and music
 - `ad-creative-review`: look at ad images and videos, tie them to the numbers, and write new versions to test
 - `meta-ads-plan`: plan a Facebook and Instagram ads campaign, then decide when to wait, test, scale or stop
+- `landing-page-plan`: plan and write a page that turns visitors into enquiries or sales (Jack Roberts' method)
+- `lead-follow-up`: reply to enquiries in under a minute, then follow up and know when to stop (Nick Saraev's method)
+- `lead-to-booking`: find where people drop out between ad click and booking, and join the two skills above
 - `reverse-engineer-marketing`: work out how a company grew from public evidence, and which plays to copy (by Corey Haines, MIT)
 - `when-to-use-rea`: decide whether REA is the right way to find out how an app's feature works, and what is off limits
 - `free-ai-apis`: search a live list of free AI APIs
