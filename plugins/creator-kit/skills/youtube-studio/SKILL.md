@@ -7,6 +7,8 @@ description: Make a YouTube video end to end with free tools - research outlier 
 
 Sixteen free tools, one pipeline. Run only the stages the request needs: "add captions to this clip" is one stage, not seven.
 
+This skill's folder is `${CLAUDE_SKILL_DIR}`. Use that path wherever `tools.md` says `$SKILL`.
+
 `tools.md` has the exact command, licence and known problems for each tool. Read a tool's entry before running it; several fail with their default install.
 
 ## Before starting
