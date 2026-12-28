@@ -15,7 +15,7 @@
     {
       "name": "dev-playbook",
       "source": "./plugins/dev-playbook",
-      "description": "Playbooks for setting up a repo for Claude, proving work, hunting crashes, security review, Postgres, visual QA and plain writing."
+      "description": "Playbooks for plan interviews, session handoffs, setting up a repo for Claude, proving work, hunting crashes, security review, Postgres, visual QA and plain writing."
     }
   ]
 }

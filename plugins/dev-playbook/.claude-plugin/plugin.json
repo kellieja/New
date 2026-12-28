@@ -1,7 +1,7 @@
 {
   "name": "dev-playbook",
-  "version": "1.0.0",
-  "description": "Playbooks for setting up a repo for Claude, proving work, hunting crashes, security review, Postgres, visual QA and plain writing.",
+  "version": "1.1.0",
+  "description": "Playbooks for plan interviews, session handoffs, setting up a repo for Claude, proving work, hunting crashes, security review, Postgres, visual QA and plain writing.",
   "author": { "name": "kellieja" },
   "repository": "https://github.com/kellieja/New"
 }
