@@ -1,6 +1,6 @@
 # creator-kit
 
-Eleven Claude skills:
+Thirteen Claude skills:
 
 - `youtube-studio`: research, voice, edit, animate, caption and export a YouTube video, or match an effect from a reference clip
 - `youtube-to-skill`: find popular creators in a niche, and turn a YouTube video or channel into a new Claude skill, with your approval before it is written
@@ -10,6 +10,8 @@ Eleven Claude skills:
 - `landing-page-plan`: plan and write a page that turns visitors into enquiries or sales (Jack Roberts' method)
 - `lead-follow-up`: reply to enquiries in under a minute, then follow up and know when to stop (Nick Saraev's method)
 - `lead-to-booking`: find where people drop out between ad click and booking, and join the two skills above
+- `teaching-videos`: plan YouTube lessons - topic, title, thumbnail, opening and outline (Jack Roberts' and Nick Saraev's method)
+- `teaching-community`: start, price and run a paid teaching community, and keep members (Nick Saraev's and Jack Roberts' method)
 - `reverse-engineer-marketing`: work out how a company grew from public evidence, and which plays to copy (by Corey Haines, MIT)
 - `when-to-use-rea`: decide whether REA is the right way to find out how an app's feature works, and what is off limits
 - `free-ai-apis`: search a live list of free AI APIs
