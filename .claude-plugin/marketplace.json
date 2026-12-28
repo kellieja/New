@@ -10,7 +10,7 @@
     {
       "name": "creator-kit",
       "source": "./plugins/creator-kit",
-      "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, review ad creative, and find free AI APIs."
+      "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, review ad creative, turn videos into skills, and find free AI APIs."
     },
     {
       "name": "dev-playbook",
