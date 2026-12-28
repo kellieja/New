@@ -1,5 +1,7 @@
 # Tools
 
+`$SKILL` is this skill's folder; `SKILL.md` gives its full path. Set it in the same command, since it does not carry over.
+
 Checked 2026-12-28 on Linux, CPU only. **Tested** means the command ran and its output was checked; **Not tested** means it comes from the project's docs. On a machine with an NVIDIA GPU, leave out `UV_TORCH_BACKEND=cpu` and pass `cuda` where a device is named.
 
 ## Research
@@ -12,7 +14,7 @@ uvx yt-dlp --skip-download --write-info-json --write-subs --write-auto-subs --su
 
 **faster-whisper** - MIT. Tested. The newest `av` breaks it, so keep the pin.
 ```bash
-uv run --no-project --python 3.12 --with faster-whisper --with "av<17" python scripts/transcribe.py input.mp4 small.en
+uv run --no-project --python 3.12 --with faster-whisper --with "av<17" python "$SKILL/scripts/transcribe.py" input.mp4 small.en
 ```
 
 **Firecrawl** - AGPL-3.0, SDKs MIT. CLI starts; requests not tested. Small keyless allowance, then `FIRECRAWL_API_KEY`.
@@ -26,7 +28,7 @@ npx -y firecrawl-cli@latest scrape "<url>"
 **Kokoro** - Apache-2.0. Tested. Python 3.12 or lower. The newest PyTorch breaks it, so keep the pin.
 ```bash
 UV_TORCH_BACKEND=cpu uv run --no-project --python 3.12 --with kokoro --with "torch<2.9" --with soundfile --with pip \
-  python scripts/voiceover.py script.txt audio/vo.wav --voice af_heart
+  python "$SKILL/scripts/voiceover.py" script.txt audio/vo.wav --voice af_heart
 ```
 Voices starting `a` are American, `b` British. Some words need `espeak-ng` installed.
 

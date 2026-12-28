@@ -8,10 +8,10 @@ description: Find a free or free-tier AI API for text, images, speech, embedding
 Looks up [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis), a community list of about 89 providers (data CC BY 4.0, by @RitOnchain). Limits change weekly, so query the live list; don't answer from memory.
 
 ```bash
-python3 scripts/find.py --no-card --no-phone --tier permanent     # ongoing free tiers, email sign-up only
-python3 scripts/find.py --search image
-python3 scripts/find.py --anthropic                               # works with Claude-style clients
-python3 scripts/find.py --id groq --full
+python3 "${CLAUDE_SKILL_DIR}/scripts/find.py" --no-card --no-phone --tier permanent     # ongoing free tiers, email sign-up only
+python3 "${CLAUDE_SKILL_DIR}/scripts/find.py" --search image
+python3 "${CLAUDE_SKILL_DIR}/scripts/find.py" --anthropic                               # works with Claude-style clients
+python3 "${CLAUDE_SKILL_DIR}/scripts/find.py" --id groq --full
 ```
 `--tier` is `permanent`, `renewable` (credits that refill) or `trial` (one-time).
 
