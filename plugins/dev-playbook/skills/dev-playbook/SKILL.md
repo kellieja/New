@@ -1,6 +1,6 @@
 ---
 name: dev-playbook
-description: Playbooks for engineering jobs where proof matters - set up a repo for Claude (CLAUDE.md and a verify script), map an unfamiliar codebase, find the root cause of a crash, attack a diff for security holes, fix slow Postgres queries or write safe migrations, check a web UI with screenshots, build a 60fps canvas demo, or rewrite a post so it does not sound like AI. Use when the user asks for one of these, or says "use the playbook".
+description: Playbooks for engineering jobs where proof matters - interview the user to stress-test a plan before building, write a handoff note for the next session, set up a repo for Claude (CLAUDE.md and a verify script), map an unfamiliar codebase, find the root cause of a crash, attack a diff for security holes, fix slow Postgres queries or write safe migrations, check a web UI with screenshots, build a 60fps canvas demo, or rewrite a post so it does not sound like AI. Use when the user asks for one of these, or says "interview me", "grill me", "poke holes in this plan", "write a handoff" or "use the playbook".
 ---
 
 # Dev Playbook
@@ -9,6 +9,7 @@ Pick the one playbook that fits, read only that file, and follow it. The user's 
 
 | Job | Read |
 |---|---|
+| Stress-test a plan by interview, or write a handoff note for the next session | `references/planning.md` |
 | Set up a repo for Claude, write a verify script, map a codebase, run a long build | `references/repo.md` |
 | Crash, failing production behaviour, security review of a diff | `references/bugs-and-security.md` |
 | Slow query, index, schema migration | `references/postgres.md` |
