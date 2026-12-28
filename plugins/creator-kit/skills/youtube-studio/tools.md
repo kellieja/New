@@ -68,6 +68,33 @@ cd graphics/intro && npx hyperframes check && npx hyperframes render -q delivery
 ```
 For heavy use, its own skills are better than guessing: `npx skills add heygen-com/hyperframes`.
 
+**Reanimate** - MIT. Tested at the commit below on a caption pop, over plain and busy footage, and on a web page animation. Its browser download was not tested. Needs Bun, on macOS or Linux; Windows is untested. The code at this commit was read before adding it here; read the changes before moving to a newer one.
+```bash
+git clone https://github.com/NiazMorshed2007/reanimate ~/Developer/reanimate
+cd ~/Developer/reanimate && git checkout -q 3f7a55a2986a84ca2173e86ee9127eefe31d046d
+cd skills/reanimate/scripts && bun install --frozen-lockfile
+```
+That is enough for video references. `sheet.ts` and `capture.ts` also need a browser: run `bash setup.sh` in that folder, which downloads Chromium if it is missing.
+
+Extract both clips at the same frame rate, then compare. `$R` is the `scripts` folder above; set it in the same command.
+```bash
+bun "$R/frames.ts" --in ref.mp4 --out match/ref/frames --fps 30 --start 0:03 --end 0:05
+bun "$R/sheet.ts" filmstrip --frames match/ref/frames --out match/ref/sheets      # then look at the sheets
+bun "$R/frames.ts" --in mine.mp4 --out match/mine/frames --fps 30
+bun "$R/compare.ts" --ref match/ref/frames --clone match/mine/frames --out match/compare --offset 0 --region x,y,w,h
+```
+- Always pass `--region` around the effect. On the whole frame, a caption with the wrong timing still passed the pixel check, because most of the frame is background.
+- Always pass `--offset 0`, with both clips starting at the same moment. Otherwise it lines the clips up itself, which can hide a late start.
+- If words, colours or footage differ from the reference, pixel mismatch means little. Measure both clips as below and compare the numbers.
+
+To measure an element, key on its colour. This prints its width in each frame as `[ms,width]`; crop close to it, and use `h`, `x1` or `y1` instead of `w` for height or position.
+```bash
+ffmpeg -hide_banner -i ref.mp4 -vf "crop=W:H:X:Y,format=rgba,colorkey=0xFFD600:0.15:0,alphaextract,negate,median=radius=6,bbox=min_val=128" -f null - 2>&1 \
+  | sed -nE 's/.*pts_time:([0-9.]+) .* w:([0-9]+) .*/\1 \2/p' | awk '{printf "%s[%d,%s]", s, $1*1000, $2; s=","}'
+bun "$R/easing.ts" --series '[[533,218],[566,276],...]'
+```
+Drop readings from before the element appears. `easing.ts` names the curve; "overshoots" means GSAP `back.out(1.7)` is a good first try. It reads slightly short on a pop, since the first visible frame is already part-way through.
+
 **Manim** - MIT. There are two:
 - Community edition, package `manim`. Tested, renders without a display. Use this one.
 - 3Blue1Brown's own `3b1b/manim`, package `manimgl`. Did not start here: it needs a display and `--with "setuptools<81"`. Use only for scenes written for it.

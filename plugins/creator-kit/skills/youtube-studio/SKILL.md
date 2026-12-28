@@ -1,11 +1,11 @@
 ---
 name: youtube-studio
-description: Make a YouTube video end to end with free tools - research outlier videos, transcribe, write a script, generate a voiceover, cut pauses, add motion graphics, captions, clean audio, a thumbnail cutout and a 4K export. Use when the user wants to research, voice, edit, animate, caption or export a YouTube video or Short, or names yt-dlp, faster-whisper, Firecrawl, Kokoro, Chatterbox, video-use, auto-editor, PySceneDetect, HyperFrames, Manim, Motion Canvas, Remotion, WhisperX, DeepFilterNet, rembg or FFmpeg.
+description: Make a YouTube video end to end with free tools - research outlier videos, transcribe, write a script, generate a voiceover, cut pauses, add motion graphics, captions, clean audio, a thumbnail cutout and a 4K export. Use when the user wants to research, voice, edit, animate, caption or export a YouTube video or Short, wants to copy an effect from a reference reel or video (a caption pop, zoom or transition), or names yt-dlp, faster-whisper, Firecrawl, Kokoro, Chatterbox, video-use, auto-editor, PySceneDetect, HyperFrames, Reanimate, Manim, Motion Canvas, Remotion, WhisperX, DeepFilterNet, rembg or FFmpeg.
 ---
 
 # YouTube Studio
 
-Sixteen free tools, one pipeline. Run only the stages the request needs: "add captions to this clip" is one stage, not seven.
+Seventeen free tools, one pipeline. Run only the stages the request needs: "add captions to this clip" is one stage, not seven.
 
 This skill's folder is `${CLAUDE_SKILL_DIR}`. Use that path wherever `tools.md` says `$SKILL`.
 
@@ -26,12 +26,20 @@ This skill's folder is `${CLAUDE_SKILL_DIR}`. Use that path wherever `tools.md` 
 | Voice | Kokoro | Chatterbox for emotion, or the user's own voice |
 | Edit | auto-editor to cut pauses | PySceneDetect to split by shot; video-use for prompt-driven edits of raw takes |
 | Graphics | HyperFrames | Manim for maths; Remotion in a React project; Motion Canvas for hand-animated diagrams |
+| Match an effect | Reanimate to measure it, HyperFrames to build it | Skip unless the user gives a reference |
 | Polish | WhisperX captions, DeepFilterNet audio | rembg for the thumbnail cutout |
 | Export | FFmpeg | |
 
 **Research.** List a channel's videos with view counts. An outlier is one far above that channel's own median, not just a big number. Study its hook, structure and pacing, then write something original. Don't reuse another creator's footage, script or voice.
 
 **Script.** Open with the payoff in the first two sentences. Write for the ear, about 150 words a minute. Mark where each graphic goes. Show the user the script before generating voice or graphics, since everything after depends on it.
+
+**Match an effect.** For "make my captions pop like this reel". Commands are in `tools.md` under Reanimate.
+
+1. Get the clip as a file. If it's a link, ask for a screen recording. Agree on one effect and its time range: this copies a single motion, not a creator's pacing, cuts or story.
+2. Extract frames, look at them, and measure the moving element. Write down start, duration, from and to, and whether it overshoots.
+3. Build it in HyperFrames with the user's own words, fonts and colours. Copy the motion, never the footage, logo or artwork.
+4. Render, compare with the reference, fix the biggest difference, repeat. Stop when timing is within 0.08 s, or after 5 rounds, and report what still differs.
 
 **Order matters.** Clean the audio, then cut pauses, then caption. Captions made before a cut drift out of sync. Lock the voiceover before timing any graphics.
 
