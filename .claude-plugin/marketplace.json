@@ -1,12 +1,21 @@
 {
   "name": "kellieja-skills",
-  "owner": { "name": "kellieja" },
-  "metadata": { "description": "Claude skills collected by kellieja." },
+  "owner": {
+    "name": "kellieja"
+  },
+  "metadata": {
+    "description": "Claude skills collected by kellieja."
+  },
   "plugins": [
     {
       "name": "creator-kit",
       "source": "./plugins/creator-kit",
       "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, and find free AI APIs."
+    },
+    {
+      "name": "dev-playbook",
+      "source": "./plugins/dev-playbook",
+      "description": "Playbooks for setting up a repo for Claude, proving work, hunting crashes, security review, Postgres, visual QA and plain writing."
     }
   ]
 }
