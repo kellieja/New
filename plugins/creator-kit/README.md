@@ -1,9 +1,10 @@
 # creator-kit
 
-Three Claude skills:
+Four Claude skills:
 
 - `youtube-studio`: research, voice, edit, animate, caption and export a YouTube video
 - `3d-video-sound`: pick and install the right tool for 3D, video and music
+- `ad-creative-review`: look at ad images and videos, tie them to the numbers, and write new versions to test
 - `free-ai-apis`: search a live list of free AI APIs
 
 Install for every project on a computer:

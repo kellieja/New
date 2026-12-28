@@ -1,7 +1,7 @@
 {
   "name": "creator-kit",
-  "version": "1.1.0",
-  "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, and find free AI APIs.",
+  "version": "1.2.0",
+  "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, review ad creative, and find free AI APIs.",
   "author": { "name": "kellieja" },
   "repository": "https://github.com/kellieja/New"
 }
