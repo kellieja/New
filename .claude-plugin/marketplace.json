@@ -74,6 +74,17 @@
       "description": "95 skills for making 3D work in Blender: modelling, materials, rigging, animation, lighting, art styles and export to Unity, Unreal and Godot. Needs Blender with the BlenderMCP add-on on the same computer. By arjun988, MIT. Pinned to a reviewed commit.",
       "homepage": "https://github.com/arjun988/blender-skills",
       "license": "MIT"
+    },
+    {
+      "name": "creator-distill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/n4wmachine/creator-distill.git",
+        "sha": "e81b24569be4c83f3adbf50fefd7d634209a222a"
+      },
+      "description": "Turn a YouTube creator's videos into a saved knowledge base of how they think and decide, then ask it about your own projects or run several creators as a jury. Needs Python 3.10+ and yt-dlp on the same computer. By n4wmachine, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/n4wmachine/creator-distill",
+      "license": "MIT"
     }
   ]
 }
