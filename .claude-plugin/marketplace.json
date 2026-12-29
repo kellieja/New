@@ -30,6 +30,17 @@
       "license": "MIT"
     },
     {
+      "name": "contentskills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blotato/contentskills.git",
+        "sha": "7ec1c59e3705f95b728b5d0da3fc18103e5ea5b0"
+      },
+      "description": "ContentSkills: set up a personal brand, plan and write a week of posts, make carousels in your own style, edit raw clips into captioned shorts on your computer, and schedule through Blotato (paid, optional). By Blotato, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/blotato/contentskills",
+      "license": "MIT"
+    },
+    {
       "name": "awwwards",
       "source": {
         "source": "git-subdir",
