@@ -10,7 +10,7 @@
     {
       "name": "creator-kit",
       "source": "./plugins/creator-kit",
-      "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, plan Meta ads, landing pages and lead follow-up, plan teaching videos and a paid community, review ad creative, turn videos into skills, study how competitors grew, decide when to look inside an app with REA, find free AI APIs, and turn a folder of sources into a linked, cited second brain."
+      "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, plan Meta ads, landing pages and lead follow-up, plan teaching videos and a paid community, review ad creative, turn videos into skills, study how competitors grew, decide when to look inside an app with REA, find free AI APIs, find and adapt 3D prompts, and turn a folder of sources into a linked, cited second brain."
     },
     {
       "name": "dev-playbook",
@@ -38,6 +38,30 @@
       },
       "description": "95 skills for making 3D work in Blender: modelling, materials, rigging, animation, lighting, art styles and export to Unity, Unreal and Godot. Needs Blender with the BlenderMCP add-on on the same computer. By arjun988, MIT. Pinned to a reviewed commit.",
       "homepage": "https://github.com/arjun988/blender-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "awwwards",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/juliobsz/skills.git",
+        "path": "awwwards",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Build a polished, animated website from a one-line brief: concept, design, motion, real copy and browser checks. By juliobsz, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/juliobsz/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "jury",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/juliobsz/skills.git",
+        "path": "jury",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Score any website the way an Awwwards jury would, with screenshots, measurements and a ranked fix list. By juliobsz, MIT. Pinned to a reviewed commit. Not affiliated with Awwwards.",
+      "homepage": "https://github.com/juliobsz/skills",
       "license": "MIT"
     }
   ]
