@@ -85,6 +85,28 @@
       "description": "Turn a YouTube creator's videos into a saved knowledge base of how they think and decide, then ask it about your own projects or run several creators as a jury. Needs Python 3.10+ and yt-dlp on the same computer. By n4wmachine, MIT. Pinned to a reviewed commit.",
       "homepage": "https://github.com/n4wmachine/creator-distill",
       "license": "MIT"
+    },
+    {
+      "name": "papercraft",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xikhar/papercraft.git",
+        "sha": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b"
+      },
+      "description": "Build scenes, web pages, games and videos that look like a handmade pop-up paper book, for any subject, in wide or vertical format. Video export needs Python with Playwright, and ffmpeg. By xikhar, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/xikhar/papercraft",
+      "license": "MIT"
+    },
+    {
+      "name": "line-art-animation",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/JDhruv14/line-art-animation.git",
+        "sha": "f9be468823ce9efa763be038dca1a90077d2404e"
+      },
+      "description": "Draw ink-on-paper animations in code: people and animals that walk and react, small living scenes, day turning to night. Needs Node 22.18+; video export also needs Chrome and ffmpeg. By JDhruv14, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/JDhruv14/line-art-animation",
+      "license": "MIT"
     }
   ]
 }
