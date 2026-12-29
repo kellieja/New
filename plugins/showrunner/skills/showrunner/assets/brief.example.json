@@ -1,0 +1,36 @@
+{
+  "business": "Harbour Lane Upholstery",
+  "job": "launch",
+  "market": { "country": "UK", "area": "Whitby and 20 miles around", "language": "en-GB" },
+  "offer": {
+    "name": "The Saturday Chair",
+    "what": "One armchair collected on a weekday, re-covered, and back by Saturday week",
+    "for": "People with a good old chair they can't bring themselves to throw out",
+    "not_for": "Flat-pack sofas, or anyone who needs it tomorrow",
+    "price": "From £340 plus fabric",
+    "source": "Owner, first message"
+  },
+  "action": {
+    "label": "Send a photo of your chair",
+    "url": "#photo",
+    "next": "Marta replies with a price the same working day"
+  },
+  "promise": "Your grandmother's chair, good for another forty years",
+  "problems": [
+    { "words": "I don't know if it's even worth saving", "source": "Owner: asked on most calls", "fix": "A straight yes or no from a photo, free" },
+    { "words": "The last place had it for four months", "source": "Google review of another shop, 2 stars", "fix": "Collection and return dates agreed before it leaves the house" },
+    { "words": "I'll pick the wrong fabric", "source": "Owner's guess", "fix": "Three samples posted, chosen for the room in the photo" }
+  ],
+  "facts": [
+    { "text": "Marta Kovac trained as an upholsterer and has worked in the trade for 22 years", "source": "Owner, first message", "publish": true },
+    { "text": "Well-made chairs commonly last another forty years after re-covering", "source": "Owner, says she will stand behind it", "publish": true },
+    { "text": "Average re-covering costs £600 in the area", "source": "Guess", "publish": false }
+  ],
+  "contact": { "phone": "[phone number]", "email": "hello@harbourlane.example", "address": "Harbour Lane, Whitby" },
+  "blanks": ["phone number", "three photos of finished chairs"],
+  "direction": {
+    "objects": ["brass tacks", "horsehair", "chalk marks on calico", "a webbing stretcher", "north light through a workshop window"],
+    "world": "The workshop bench: calico, chalk lines and brass, in cool window light",
+    "signature": "It's the site where you peel the old fabric back and see what is holding the chair up"
+  }
+}
