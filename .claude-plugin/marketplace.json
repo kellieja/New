@@ -28,6 +28,30 @@
       "description": "Claude Ads: audit ad accounts from their exports on Google, Meta, YouTube, LinkedIn, TikTok, Microsoft and six more. By AgriciDaniel, MIT. Pinned to a reviewed commit.",
       "homepage": "https://github.com/AgriciDaniel/claude-ads",
       "license": "MIT"
+    },
+    {
+      "name": "awwwards",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/juliobsz/skills.git",
+        "path": "awwwards",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Build a polished, animated website from a one-line brief: concept, design, motion, real copy and browser checks. By juliobsz, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/juliobsz/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "jury",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/juliobsz/skills.git",
+        "path": "jury",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Score any website the way an Awwwards jury would, with screenshots, measurements and a ranked fix list. By juliobsz, MIT. Pinned to a reviewed commit. Not affiliated with Awwwards.",
+      "homepage": "https://github.com/juliobsz/skills",
+      "license": "MIT"
     }
   ]
 }
