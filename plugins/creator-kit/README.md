@@ -1,6 +1,6 @@
 # creator-kit
 
-Fourteen Claude skills:
+Fifteen Claude skills:
 
 - `youtube-studio`: research, voice, edit, animate, caption and export a YouTube video, or match an effect from a reference clip
 - `youtube-to-skill`: find popular creators in a niche, and turn a YouTube video or channel into a new Claude skill, with your approval before it is written
@@ -15,6 +15,7 @@ Fourteen Claude skills:
 - `reverse-engineer-marketing`: work out how a company grew from public evidence, and which plays to copy (by Corey Haines, MIT)
 - `when-to-use-rea`: decide whether REA is the right way to find out how an app's feature works, and what is off limits
 - `free-ai-apis`: search a live list of free AI APIs
+- `3d-prompts`: search a live gallery of about 500 3D prompts and adapt one to your own idea (gallery by TripoGrowthLab)
 - `second-brain`: turn a folder of repos, PDFs and notes into a linked Obsidian vault with a source line for every claim, then check it (adapted from a Claude Course prompt)
 
 Install for every project on a computer:
