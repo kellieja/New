@@ -1,7 +1,7 @@
 {
   "name": "creator-kit",
-  "version": "1.10.0",
-  "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, plan Meta ads, landing pages and lead follow-up, plan teaching videos and a paid community, review ad creative, turn videos into skills, study how competitors grew, decide when to look inside an app with REA, and find free AI APIs.",
+  "version": "1.11.0",
+  "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, plan Meta ads, landing pages and lead follow-up, plan teaching videos and a paid community, review ad creative, turn videos into skills, study how competitors grew, decide when to look inside an app with REA, find free AI APIs, and turn a folder of sources into a linked, cited second brain.",
   "author": { "name": "kellieja" },
   "repository": "https://github.com/kellieja/New"
 }
