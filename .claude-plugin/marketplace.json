@@ -8,6 +8,11 @@
   },
   "plugins": [
     {
+      "name": "showrunner",
+      "source": "./plugins/showrunner",
+      "description": "Turn a business, an offer or a website link into a complete launch kit - message, animated landing page, ads, follow-up and search setup - that agrees with itself and is checked for invented claims and broken pages before handover."
+    },
+    {
       "name": "creator-kit",
       "source": "./plugins/creator-kit",
       "description": "Make YouTube videos, 3D scenes, music and launch films with free tools, plan Meta ads, landing pages and lead follow-up, plan teaching videos and a paid community, review ad creative, turn videos into skills, study how competitors grew, decide when to look inside an app with REA, find free AI APIs, and turn a folder of sources into a linked, cited second brain."
