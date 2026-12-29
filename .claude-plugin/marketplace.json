@@ -28,6 +28,17 @@
       "description": "Claude Ads: audit ad accounts from their exports on Google, Meta, YouTube, LinkedIn, TikTok, Microsoft and six more. By AgriciDaniel, MIT. Pinned to a reviewed commit.",
       "homepage": "https://github.com/AgriciDaniel/claude-ads",
       "license": "MIT"
+    },
+    {
+      "name": "blender-skills",
+      "source": {
+        "source": "github",
+        "repo": "arjun988/blender-skills",
+        "sha": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c"
+      },
+      "description": "95 skills for making 3D work in Blender: modelling, materials, rigging, animation, lighting, art styles and export to Unity, Unreal and Godot. Needs Blender with the BlenderMCP add-on on the same computer. By arjun988, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/arjun988/blender-skills",
+      "license": "MIT"
     }
   ]
 }
