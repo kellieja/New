@@ -30,14 +30,14 @@
       "license": "MIT"
     },
     {
-      "name": "blender-skills",
+      "name": "contentskills",
       "source": {
-        "source": "github",
-        "repo": "arjun988/blender-skills",
-        "sha": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c"
+        "source": "url",
+        "url": "https://github.com/blotato/contentskills.git",
+        "sha": "7ec1c59e3705f95b728b5d0da3fc18103e5ea5b0"
       },
-      "description": "95 skills for making 3D work in Blender: modelling, materials, rigging, animation, lighting, art styles and export to Unity, Unreal and Godot. Needs Blender with the BlenderMCP add-on on the same computer. By arjun988, MIT. Pinned to a reviewed commit.",
-      "homepage": "https://github.com/arjun988/blender-skills",
+      "description": "ContentSkills: set up a personal brand, plan and write a week of posts, make carousels in your own style, edit raw clips into captioned shorts on your computer, and schedule through Blotato (paid, optional). By Blotato, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/blotato/contentskills",
       "license": "MIT"
     },
     {
@@ -62,6 +62,17 @@
       },
       "description": "Score any website the way an Awwwards jury would, with screenshots, measurements and a ranked fix list. By juliobsz, MIT. Pinned to a reviewed commit. Not affiliated with Awwwards.",
       "homepage": "https://github.com/juliobsz/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "blender-skills",
+      "source": {
+        "source": "github",
+        "repo": "arjun988/blender-skills",
+        "sha": "7867ac6d76b274f6b7fce65d53d996e4aed3ef2c"
+      },
+      "description": "95 skills for making 3D work in Blender: modelling, materials, rigging, animation, lighting, art styles and export to Unity, Unreal and Godot. Needs Blender with the BlenderMCP add-on on the same computer. By arjun988, MIT. Pinned to a reviewed commit.",
+      "homepage": "https://github.com/arjun988/blender-skills",
       "license": "MIT"
     }
   ]
